@@ -125,3 +125,5 @@ docker compose logs -f openhab
 10. GET `coap://localhost:5683/large` CoAP-клієнтом → великий payload (Block2).
 11. Перевірити openHAB Items та Sitemap після запуску; значення мають оновлюватися приблизно кожні 5 секунд.
 
+## ШІ
+ШІ під час виконання завдання не використовувався. 
